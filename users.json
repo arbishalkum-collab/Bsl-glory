@@ -1,0 +1,24 @@
+{
+  "admin": {
+    "password": "a48d80fc4e63cc3eecb65b5c8aa7cc5a969c1bbf157067b79230f11afcdada5e",
+    "is_admin": true,
+    "credits": 999999,
+    "guilds": [],
+    "created": 1797747600.427465
+  },
+  "macbook": {
+    "password": "3cc7695d1ac46964bd46dc7018b90bb2142b5e774daae24e29c2b80340f016ff",
+    "credits": 0,
+    "created": 1797748653.3626091,
+    "guilds": [
+      {
+        "guild_id": "3056952138",
+        "clan_id": "3056952138",
+        "count": 4,
+        "region": "IND",
+        "at": 1797748672.9293911
+      }
+    ],
+    "is_admin": false
+  }
+}
